@@ -2,8 +2,8 @@ Welcome to the HTController wiki!
 
 This project had many obstacles that were rectified. I'll try to make it clear when something was changed later.
 
-* [Support Documentation (DUMP - To be updated/organized)](https://github.com/DiogoRaimundo/HTController/wiki/Support-Documentation)
-* [Components](https://github.com/DiogoRaimundo/HTController/wiki/Components)
+* [Support Documentation (incomplete)](https://github.com/DiogoRaimundo/HTController/wiki/Support-Documentation)
+* [Components (incomplete)](https://github.com/DiogoRaimundo/HTController/wiki/Components)
 
 The final result can be seen in the images below
 
