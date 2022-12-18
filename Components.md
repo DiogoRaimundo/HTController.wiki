@@ -5,6 +5,9 @@
 ## Rotary Encoders
 * [EC12E, EC12D Rotary Encoder Datasheet (PDF)](https://github.com/DiogoRaimundo/HTController/files/10253732/EC12E-1370769.pdf)
 
+## Fans
+* [Noctua NF-A20 PWM Product Page](https://noctua.at/en/products/fan/nf-a20-pwm)
+
 ## Visual Feedback
 * [Kingbright 3mm LED Datasheet (PDF)](https://github.com/DiogoRaimundo/HTController/files/10253734/WP3A8GD.pdf)
 * [Displaytech 162B LCD Datasheet (PDF)](https://github.com/DiogoRaimundo/HTController/files/10253735/0900766b806dda15.pdf)
