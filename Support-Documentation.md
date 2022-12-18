@@ -13,7 +13,7 @@
 - [3-Pin Rotary Encoders - How do they work?](https://www.candrian.gr/index.php/3-pin-rotary-encoder-how-to/)
 
 ## Fans
-- [Control Fan Speed (PDF)](media/how-to-control-fan-speed.pdf)
+- [Control Fan Speed (PDF)](https://github.com/DiogoRaimundo/HTController/files/10253731/how-to-control-fan-speed.pdf)
 
 ## LCDs
 - [16x2 LCD with Arduino](https://www.instructables.com/Connect-A-16x2-LCD-Display-To-An-Arduino/)
